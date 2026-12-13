@@ -1,5 +1,5 @@
-libs/
 third_party/
+build/
 .cache/
 compile_commands.json
 .DS_Store
