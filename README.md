@@ -2,6 +2,8 @@
 
 A software-rendered ImGui library for [Znml](https://github.com/ULAchelous/Znml).
 
+![Znml-ImGui overlay running in a game](docs/screenshot.jpg)
+
 > [!IMPORTANT]
 > This library has not been fully tested and may crash at runtime.
 

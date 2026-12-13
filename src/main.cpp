@@ -74,8 +74,8 @@ static int memfd(char* name, unsigned int flags) {
     #endif
 }
 void render() {
-    if(!IS_DISPLAY) return;
     memset(buf, 0, width * height * sizeof(uint32_t));
+    if(!IS_DISPLAY) return;
     ImGuiIO& io = ImGui::GetIO();
     io.DisplaySize = ImVec2((float)width, (float)height);
     io.DeltaTime = 1.0f / 60.0f;
